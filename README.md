@@ -141,7 +141,7 @@ If you're pointed at a "BTC solo pool" but this tool shows its Stratum endpoint 
 ```
 ┌──────────┐  Stratum   ┌────────────┐
 │  Script  │◄──────────►│  BCH Pool  │
-└────┬─────┘ TCP or TLS  └────────────┘
+└────┬─────┘ TCP or TLS └────────────┘
      │
      ▼
  1. mining.subscribe  →  get ExtraNonce
