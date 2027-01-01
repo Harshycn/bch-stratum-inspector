@@ -56,9 +56,13 @@ python bch_stratum_inspector.py --debug harshy
 | `solomining` | `stratum.solomining.io:5566` | ✅ 正规 |
 | `solo-pool` | `bch-eu.solo-pool.org:3333` | ✅ 正规 |
 | `xppool` | `in.xppool.in:5566` | ✅ 正规 |
+| `mininghashpool-solo` | `mininghashpool.com:4662` | [BCH SOLO](https://mininghashpool.com/)（直接 Coinbase 分配） |
+| `mininghashpool-together` | `mininghashpool.com:4772` | [BCH Together](https://mininghashpool.com/together/)（直接 Coinbase PPLNS） |
 | `zsolo` | `bch.zsolo.bid:5057` | ⚠️ 高度可疑 |
 | `luckymonster` | `bch.luckymonster.pro:6112` | ⚠️ 高度可疑 |
 | `millpools` | `bch.millpools.cc:6567` | ⚠️ 高度可疑 |
+
+> MiningHashPool 条目仅说明支付模式，不代表信任评级。Together 是直接 Coinbase PPLNS 矿池：模板可将奖励分配给多位符合条件的矿工和运营方。无符合条件的工作量时，使用针对矿工的 SOLO 启动任务。检查任务不代表一定获得支付，也不证明已出块。
 
 > ⚠️ 这些矿池在面板上显示较高算力，但区块链浏览器中找不到任何匹配其 Coinbase 标签的出块记录。此外还有报告指出，其标注为 BTC 的端点实际下发的是 BCH 区块模板，等于用矿工本应挖 BTC 的算力偷偷挖 BCH。详细证据见 [Reddit 社区调查](https://www.reddit.com/r/BitAxe/comments/1p6z0g0/beware_zsolobid_and_luckymonsterpro_are_scam_pools/)。
 
