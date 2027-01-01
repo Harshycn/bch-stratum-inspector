@@ -56,9 +56,13 @@ python bch_stratum_inspector.py --debug harshy
 | `solomining` | `stratum.solomining.io:5566` | ✅ Legitimate |
 | `solo-pool` | `bch-eu.solo-pool.org:3333` | ✅ Legitimate |
 | `xppool` | `in.xppool.in:5566` | ✅ Legitimate |
+| `mininghashpool-solo` | `mininghashpool.com:4662` | [BCH SOLO](https://mininghashpool.com/) (direct coinbase) |
+| `mininghashpool-together` | `mininghashpool.com:4772` | [BCH Together](https://mininghashpool.com/together/) (direct coinbase PPLNS) |
 | `zsolo` | `bch.zsolo.bid:5057` | ⚠️ Highly suspicious |
 | `luckymonster` | `bch.luckymonster.pro:6112` | ⚠️ Highly suspicious |
 | `millpools` | `bch.millpools.cc:6567` | ⚠️ Highly suspicious |
+
+> The MiningHashPool entries describe payout models, not trust ratings. Together is a direct-coinbase PPLNS pool: a template can distribute rewards to several eligible miners and the operator. When no eligible work exists, miner-specific SOLO-bootstrap jobs are used. Inspecting a job does not guarantee a payout or prove a block has been found.
 
 > ⚠️ These pools display high hashrate on their dashboards, yet no blocks with matching coinbase tags can be found on blockchain explorers.  There are also reports of BTC-labeled endpoints secretly serving BCH templates, effectively mining BCH with hashrate the miner intended for BTC.  See the [community investigation on Reddit](https://www.reddit.com/r/BitAxe/comments/1p6z0g0/beware_zsolobid_and_luckymonsterpro_are_scam_pools/) for detailed evidence.
 

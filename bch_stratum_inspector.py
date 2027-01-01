@@ -51,6 +51,9 @@ POOLS = {
     'solomining':   ('stratum.solomining.io',    5566),
     'solo-pool':    ('bch-eu.solo-pool.org',     3333),
     'xppool':       ('in.xppool.in',             5566),
+    # ── Additional endpoints (no trust rating) ──
+    'mininghashpool-solo':     ('mininghashpool.com', 4662),
+    'mininghashpool-together': ('mininghashpool.com', 4772),
     # ── Highly suspicious pools (see https://redd.it/1p6z0g0) ──
     'zsolo':        ('bch.zsolo.bid',            5057),
     'luckymonster': ('bch.luckymonster.pro',     6112),
